@@ -1,0 +1,3 @@
+checkpoint,progress_percent,observed_pooled_auc,n_cases,n_controls,n_cases_with_score,n_controls_with_score,mean,sd,ci_lower,ci_upper,n_valid,n_undefined,n_withdrawals_evaluable,withdrawal_progress_mean_pct,withdrawal_progress_sd_pct,n_marches,n_unique_participants,n_case_participants,n_control_participants,n_bootstrap,seed,status
+peak,58.0,0.842020592020592,7.0,446.0,7.0,444.0,0.8422975997348978,0.06779129257024405,0.6933295454545455,0.9457353228762901,5000.0,0.0,7,54.16202294625267,12.141446313430995,10,256,7,249,5000,42,ok
+completion,100.0,0.7648942985265855,7.0,446.0,7.0,446.0,0.765137938122864,0.0764623614607846,0.5993713347407928,0.8901104886399004,5000.0,0.0,7,54.16202294625267,12.141446313430995,10,256,7,249,5000,42,ok

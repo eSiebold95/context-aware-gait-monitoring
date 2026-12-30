@@ -1,0 +1,6 @@
+population,n_unique_participants,n_participant_marches,n_gait_marches,n_questionnaire_marches,n_with_demographics
+Registered,272,484,464,457,272
+Started,262,484,464,457,262
+Included,262,484,464,457,262
+Gait analysis,258,479,464,452,258
+Questionnaire descriptives,257,479,459,457,257

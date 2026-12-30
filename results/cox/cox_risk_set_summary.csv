@@ -1,0 +1,4 @@
+outcome,n_risk_sets,events_included,events_excluded_not_in_cohort,events_excluded_missing_case_score,events_excluded_missing_control_scores,participants_at_risk_median,participants_at_risk_q1,participants_at_risk_q3,participants_with_score_median,participants_with_score_q1,participants_with_score_q3,score_coverage_percent_median,score_coverage_percent_q1,score_coverage_percent_q3,score_age_minutes_median,score_age_minutes_q1,score_age_minutes_q3,n_event_control_comparisons
+all_dnf,18,18,0,0,0,68.5,64.25,77.75,64.5,58.75,71.0,93.50539811066128,88.53086419753086,95.36658653846155,5.25,5.088467766666667,5.368567716666666,1037
+lb_injury,7,7,0,0,0,65.0,54.0,67.5,62.0,42.5,64.5,95.38461538461539,94.4511217948718,95.55531167690958,5.3,5.088467766666667,5.4,366
+heat,5,5,0,0,0,80.0,79.0,81.0,73.0,71.0,73.0,91.25,90.12345679012346,93.42105263157895,5.18304085,5.04384155,5.319669716666667,357

@@ -1,0 +1,6 @@
+distance_group,n_responses,n_unique_people,n_pain,pain_median,pain_q25,pain_q75,n_rpe,rpe_median,rpe_q25,rpe_q75
+All questionnaires,476,261,,,,,,,,
+All finishers,457,257,457.0,8.0,6.0,9.0,457.0,8.0,6.0,9.0
+50 km,129,129,129.0,7.0,4.0,8.0,129.0,7.0,5.0,8.0
+51-99 km,145,145,145.0,7.0,6.0,8.0,145.0,8.0,6.0,9.0
+100 km,183,183,183.0,8.0,7.0,9.0,183.0,8.0,7.0,9.0

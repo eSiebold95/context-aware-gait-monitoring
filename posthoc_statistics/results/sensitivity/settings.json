@@ -1,0 +1,41 @@
+{
+  "configurations": [
+    "no_model",
+    "state_model",
+    "conditional_model",
+    "complete_model"
+  ],
+  "fold_settings": {
+    "1": {
+      "half_life_observation": 60,
+      "alpha": 0.01148597964710385
+    },
+    "2": {
+      "half_life_observation": 60,
+      "alpha": 0.01148597964710385
+    },
+    "3": {
+      "half_life_observation": 60,
+      "alpha": 0.01148597964710385
+    },
+    "4": {
+      "half_life_observation": 60,
+      "alpha": 0.01148597964710385
+    },
+    "5": {
+      "half_life_observation": 60,
+      "alpha": 0.01148597964710385
+    }
+  },
+  "evaluation_settings": {
+    "min_peak_progress_pct": 10,
+    "warmup_progress_pct": 5
+  },
+  "n_bootstrap": 5000,
+  "seed": 42,
+  "lag_minutes": 5,
+  "max_age_minutes": 25,
+  "hr_step": 0.1,
+  "sigma_pct": 6.0,
+  "matched_prediction_timestamps": true
+}

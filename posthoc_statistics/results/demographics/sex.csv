@@ -1,0 +1,11 @@
+population,sex,n,n_valid,n_missing,percent
+Registered,m,254,272,0,93.38235294117646
+Registered,f,18,272,0,6.617647058823529
+Started,m,245,262,0,93.5114503816794
+Started,f,17,262,0,6.488549618320611
+Included,m,245,262,0,93.5114503816794
+Included,f,17,262,0,6.488549618320611
+Gait analysis,m,242,258,0,93.7984496124031
+Gait analysis,f,16,258,0,6.2015503875969
+Questionnaire descriptives,m,241,257,0,93.77431906614785
+Questionnaire descriptives,f,16,257,0,6.22568093385214

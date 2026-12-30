@@ -1,0 +1,17 @@
+# Confidential study data
+/cases/
+/mapping/
+
+# Fitted models and private results
+/trained_models/
+/private_results/
+
+# Subgroup-level GPS statistics
+/posthoc_statistics/results/gps/group_summary.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
